@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Todo App</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="todo-container max-w-md mx-auto mt-10 p-6">
+
+<h1 class="text-3xl font-bold text-center mb-5">
+📝 My Tasks
+</h1>
+
+<div class="flex gap-2">
+
+<input
+type="text"
+id="todo-input"
+class="flex-1 border border-gray-300 rounded px-4 py-2"
+placeholder="Tambah tugas baru..."
+>
+
+<button
+id="add-btn"
+class="bg-blue-500 text-white px-4 py-2 rounded"
+>
+
+Add
+
+</button>
+
+</div>
+
+<p
+id="error-message"
+class="text-red-500 text-sm mt-2 hidden"
+>
+
+Input tidak boleh kosong!
+
+</p>
+
+
+<!-- Filter -->
+
+<div class="flex gap-2 justify-center mt-5">
+
+<button
+class="filter-btn px-4 py-1 rounded"
+data-filter="all"
+>
+
+All
+
+</button>
+
+<button
+class="filter-btn px-4 py-1 rounded"
+data-filter="active"
+>
+
+Active
+
+</button>
+
+<button
+class="filter-btn px-4 py-1 rounded"
+data-filter="completed"
+>
+
+Completed
+
+</button>
+
+</div>
+
+
+<ul
+id="todo-list"
+class="space-y-3 mt-6"
+></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
